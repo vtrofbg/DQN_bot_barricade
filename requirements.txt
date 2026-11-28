@@ -1,0 +1,4 @@
+playwright>=1.40
+--extra-index-url https://download.pytorch.org/whl/cu130
+numpy>=1.26
+torch==2.10.0+cu130
